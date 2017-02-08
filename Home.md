@@ -2,7 +2,7 @@ Papyrus Hackathon
 ---
 
 ### Aim
-The aim of the hackathon is to introduce users to Papyrus and UML profiles through a game. For the hackathon we plan to develop a UML profile that users can instantiate to model a virtual army (consisting of robots, tanks etc.) and a simulator that can read a pair of such models and simulate a battle between the two armies in the spirit of MIT's [Battlecode](https://www.battlecode.org/).
+The aim of the hackathon is to introduce users to Papyrus and UML profiles through a game. For the hackathon we plan to develop a UML profile that users can instantiate to model a virtual army (consisting of robots, tanks etc.) and a simulator that can read a pair of such models and simulate a battle between the two armies in the spirit of MIT's [Battlecode](https://www.battlecode.org/) (recording of 2017 final tournament [here](https://www.twitch.tv/videos/119778277)).
 
 ![Battlecode screencast](battlecode.png)
 
