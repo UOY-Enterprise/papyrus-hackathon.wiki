@@ -17,6 +17,8 @@ The profile will specify the types of units that can comprise an army as well as
 ### The simulator
 Clearly, we should try to reuse as much code as possible from existing initiatives. Building on the Battlecode simulator (JVM-based) is one option but **we need the input of the community** here on potential alternatives.
 
+Another option is [Battle of Wesnoth](https://www.wesnoth.org/), which is a mature open source RTS with Lua APIs for scripting the AI.
+
 ### Participation
 If you are interested in joining this initiative, please create an issue and we'll grant you access to the repository. The team currently consists of
 
