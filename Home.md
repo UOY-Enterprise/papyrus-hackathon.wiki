@@ -17,7 +17,13 @@ The profile will specify the types of units that can comprise an army as well as
 ### The simulator
 Clearly, we should try to reuse as much code as possible from existing initiatives. Building on the Battlecode simulator (JVM-based) is one option but **we need the input of the community** here on potential alternatives.
 
-Another option is [Battle of Wesnoth](https://www.wesnoth.org/), which is a mature open source RTS with Lua APIs for scripting the AI.
+More options:
+* [Battle of Wesnoth](https://www.wesnoth.org/), which is a mature open source RTS with Lua APIs for scripting the AI.
+* [Widelands](https://wl.widelands.org/): real-time, but it's more of a resource trading game (Settlers clone?). Uses Lua for scripting.
+* [0 AD](https://play0ad.com/): still in alpha, inspired by Age of Empires. Uses JavaScript for scripting.
+* [Warzone 2100](http://wz2100.net/): futuristic, uses JavaScript for scripting.
+
+We'd need to first manually try to do a simple proof of concept of what we'd need to generate, and compare across games. Volunteers?
 
 ### Participation
 If you are interested in joining this initiative, please create an issue and we'll grant you access to the repository. The team currently consists of
